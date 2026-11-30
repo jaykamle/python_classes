@@ -1,110 +1,64 @@
-for i in range(2,6):
-    print(i)
+name ="jaykamle"
+
+print(name[4])
+
+name = "honi raijada"
+print (name[-6])
+
+name ="ragini nagar"
+
+print(name[0:5])
+
+name ="jaykamle"
+
+print(name.upper())
+name ="jay"
+print(name.lower())
+
+name ="jaykamel"
+print(name.title())
+
+name="jaykamle"
+print(name.capitalize())
+
+name ="JaY KamLe"
+print(name.swapcase())
+
+text ="hello jay "
+print(text.find("j"))
+print(text.count("o"))
+print(text.startswith("h"))
+print(text.endswith("y"))
 
 
-for i in range (4,13):
-     print (i)
+text="hello jay"
+print(text.strip())
+print (text.replace("hello","sneha"))
 
- for i in range(17,23):
-      print(i)
+text = "jaykamle business analyst"
+words = text.split()
+print(words)
 
+text = "jaykamle business analyst"
+love_text ="-".join(text)
+print(love_text)
 
-for i in range (5):
-     print(i)
+text ="Jay123"
 
-
-for i in range(2,10,2):
-     print(i)
-
-for i in range(3,20,2):
-     print(i)
-
-i=1
-
-while i<=5:
-     print(i)
-
-     i+=1
+print(text.isalnum())
+print(text.isalpha())
+print(text.isdigit())
+print(text.isspace())
+print(text.islower())
+print(text.isupper())
 
 
-i =1
+name ="jay"
 
-while i<=3:
-     print("hello")
+print(f"hello {name}")
 
-     i+=1
+name ="jay"
+age ="22"
 
-for ram in range (1,10):
-     if ram==5:
-          break
-     print(ram)
+print(f"my name is {name} and i am {age} years old")
 
-for i in range(1,6):
-
-     if i==3:
-          continue
-     print("raam:",i)
-
-for i in range(1,6):
-     if i ==3:
-
-          pass
-     print(i)
-
-
-for chips in range (1,11):
-     if chips==5:
-          continue
-
-     if chips ==9:
-          break
-     print(chips)
-
-
-for i in range(1,4):
-     print(i)
-
-i=1
-while i<=3:
-     print(i)
-     i+=1
-
-total=0
-
-for i in range(1,6):
-     total+=i
-
-print("total",total)
-
-total=0
-
-for i in range (1,7):
-     total+=i
-print("maxtotal",total)
-
-print(1+2)
-
-print(4-2)
-
-print(10*2)
-
-print(10/2)
-
-print(10%3)
-
-age = 20
-print(age>18 and age<25)
-
-age=70
-print(age<18 or age>60)
-
-fruits =["apple","mango", 'banana']
-print("apple" in fruits)
-print("grapes" not in fruits)
-
-age =46
-
-if age >18 or age<30:
-    print("eligible")
-else:
-    print("not eligible")
