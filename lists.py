@@ -129,3 +129,17 @@ a =[1,2,3]
 a[0]=10
 
 print(a)
+
+#append() vs extend()
+a=[1,2]
+a.append([3,4])
+print(a)
+#it is worng iof i want to add list like that
+
+#right method is extend() to add list  like thet[3,4]
+
+a=[1,2]
+a.extend([3,4])
+print(a)
+
+
