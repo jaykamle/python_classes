@@ -1,3 +1,5 @@
-a=[1,2]
-a.extend([3,4])
-print(a)
+s2={1,2,3}
+
+s2.clear()
+
+print(s2)

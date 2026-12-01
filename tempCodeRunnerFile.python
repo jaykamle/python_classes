@@ -1,0 +1,6 @@
+student =("jay",22,"Bhopal")
+name,age,city =student
+
+print(f"name: {name}")
+print(f"age: {age}")
+print(f"city: {city}")
