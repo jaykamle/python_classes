@@ -1,5 +1,5 @@
-s2={1,2,3}
+student ={"name": "jay","age":22}
 
-s2.clear()
+print(student.setdefault("city","bhopal"))
 
-print(s2)
+print(student)
